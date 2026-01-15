@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaque Alves - Inspetor de Pintura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Isaque Alves</h1>
+        <h2>Inspetor de Pintura Industrial</h2>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inspecao">Inspeção de Pintura</a></li>
+            <li><a href="#engenharia">Engenharia de Produção</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <section id="inspecao">
+        <h3>Inspeção de Pintura</h3>
+        <p>Conteúdos técnicos e educacionais sobre inspeção de pintura industrial e em obras, boas práticas, controle de qualidade e fundamentos aplicados à rotina de campo.</p>
+    </section>
+
+    <section id="engenharia">
+        <h3>Engenharia de Produção</h3>
+        <p>Espaço dedicado aos estudos em Engenharia de Produção, com foco em processos, qualidade, organização e melhoria contínua.</p>
+    </section>
+
+    <section id="sobre">
+        <h3>Sobre</h3>
+        <p>Atuação profissional na área de inspeção de pintura, certificação ABRACO N1 e interesse em desenvolvimento contínuo.</p>
+    </section>
+
+    <section id="contato">
+        <h3>Contato</h3>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/isaquealves">isaquealves</a></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Isaque Alves</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #005f73;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px 0;
+    background-color: #0a9396;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #005f73;
+    color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #005f73;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px 0;
+    background-color: #0a9396;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #005f73;
+    color: white;
+}
